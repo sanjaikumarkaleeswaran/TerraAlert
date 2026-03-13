@@ -168,21 +168,7 @@ cp .env.example .env
 
 Fill in your `.env`:
 
-```env
-# Server
-PORT=3001
-ANTHROPIC_API_KEY=sk-ant-...
-NASA_FIRMS_API_KEY=your_firms_key
-OPENWEATHER_API_KEY=your_owm_key
-REDIS_URL=rediss://...upstash.io:PORT
-REDIS_TOKEN=your_upstash_token
-VAPID_PUBLIC_KEY=your_vapid_public
-VAPID_PRIVATE_KEY=your_vapid_private
 
-# Client (Vite)
-VITE_API_URL=http://localhost:3001
-VITE_WS_URL=ws://localhost:3001
-```
 
 > 💡 Generate VAPID keys with: `npx web-push generate-vapid-keys`
 
